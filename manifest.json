@@ -9,6 +9,14 @@
     "owner": "jellyfin",
     "versions": [
       {
+        "changelog": "### Security\n\n- Update the bundled Microsoft.Bcl.Cryptography dependency to 10.0.16 to address [GHSA-jhxf-6qff-p2jg](https://github.com/advisories/GHSA-jhxf-6qff-p2jg).\n\n### Changed\n\n- Update the bundled Microsoft.AspNetCore.Authentication.OpenIdConnect dependency from 10.0.13 to 10.0.16.\n- Refresh development and test dependencies and the CI workflows.\n\n",
+        "checksum": "f302c6dc24d0a626ab497fd8c6e28adf",
+        "sourceUrl": "https://github.com/edmogeor/jellyfin-plugin-oidc/releases/download/v0.3.6.0/oidc-authentication_0.3.6.0.zip",
+        "targetAbi": "12.0.0.0",
+        "timestamp": "2026-12-28T15:05:07Z",
+        "version": "0.3.6.0"
+      },
+      {
         "changelog": "### Changed\n\n- Update the bundled Microsoft.AspNetCore.Authentication.OpenIdConnect dependency from 10.0.12 to 10.0.13.\n- Update development and test dependencies and the CodeQL workflow.\n\n",
         "checksum": "3adae3b8a94ed3fc895d02619224af6d",
         "sourceUrl": "https://github.com/edmogeor/jellyfin-plugin-oidc/releases/download/v0.3.5.0/oidc-authentication_0.3.5.0.zip",
@@ -239,14 +247,6 @@
         "targetAbi": "12.0.0.0",
         "timestamp": "2026-09-16T22:21:01Z",
         "version": "0.1.10.0"
-      },
-      {
-        "changelog": "\n- Keep the Jellyfin sign-in heading while showing only the OIDC button when local passwords are disabled for all Jellyfin Users without direct redirects.\n- Reload Jellyfin Web after saving OIDC settings so the first logout uses the updated login state.\n- Do not redirect active Jellyfin Web sessions to OIDC after a page refresh.\n\n",
-        "checksum": "3ef7d64f4dc6306f9d89a45dc8a3f195",
-        "sourceUrl": "https://github.com/edmogeor/jellyfin-plugin-oidc/releases/download/v0.1.9.0/oidc-authentication_0.1.9.0.zip",
-        "targetAbi": "12.0.0.0",
-        "timestamp": "2026-09-16T21:27:18Z",
-        "version": "0.1.9.0"
       }
     ]
   }
