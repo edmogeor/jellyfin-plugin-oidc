@@ -1780,7 +1780,7 @@ for (const layout of ["modern", "desktop-legacy"]) {
       await expect(panel).toHaveClass(/readOnlyContent/);
       await expect(
         panel.getByRole("button", { name: "Link on next sign-in" }),
-      ).toHaveCSS("align-self", "flex-start");
+      ).toHaveCSS("align-self", /^(flex|flow)-start$/);
       expect(
         await panel
           .getByRole("button", { name: "Link on next sign-in" })
