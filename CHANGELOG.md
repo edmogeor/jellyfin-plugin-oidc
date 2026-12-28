@@ -1,3 +1,14 @@
+## [0.3.6.0]
+
+### Security
+
+- Update the bundled Microsoft.Bcl.Cryptography dependency to 10.0.16 to address [GHSA-jhxf-6qff-p2jg](https://github.com/advisories/GHSA-jhxf-6qff-p2jg).
+
+### Changed
+
+- Update the bundled Microsoft.AspNetCore.Authentication.OpenIdConnect dependency from 10.0.13 to 10.0.16.
+- Refresh development and test dependencies and the CI workflows.
+
 ## [0.3.5.0]
 
 ### Changed
